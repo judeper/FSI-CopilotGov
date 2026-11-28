@@ -28,8 +28,8 @@ Both repositories are **standalone** -- no cross-repo dependencies. Where govern
 | **What it governs** | AI capabilities embedded in M365 apps | Custom AI agents and automated workflows |
 | **Governance model** | Three governance levels: Baseline, Recommended, Regulated | Three governance zones: Zone 1 (Personal), Zone 2 (Team), Zone 3 (Enterprise) |
 | **Pillars** | 1. Readiness & Assessment, 2. Security & Protection, 3. Compliance & Audit, 4. Operations & Monitoring | 1. Security, 2. Management, 3. Reporting, 4. SharePoint |
-| **Controls** | {{ counts.controls }} | 71 |
-| **Playbooks** | {{ counts.playbooks_total }} ({{ counts.playbooks_control }} control + {{ counts.playbooks_cross_cutting }} cross-cutting) | 284 (4 per control) |
+| **Controls** | {{ counts.controls }} | 79 |
+| **Playbooks** | {{ counts.playbooks_total }} ({{ counts.playbooks_control }} control + {{ counts.playbooks_cross_cutting }} cross-cutting) | 316 (4 per control) |
 | **Key concepts** | Semantic Index, Graph grounding, discovery amplification, Restricted SharePoint Search, DSPM for AI | Managed Environments, Connectors, DLP Connector Policies, Agent Lifecycle, Multi-Agent Orchestration |
 | **Primary risk** | Oversharing amplification -- Copilot surfaces content users already have access to, but at unprecedented speed and scale | Unauthorized agent creation -- custom agents that access regulated data without governance |
 | **Deployment model** | Org-wide (Copilot is tenant-level, per-user licensed) | Per-agent (each agent is individually built, tested, deployed) |
@@ -98,7 +98,7 @@ Both repositories are **standalone** -- no cross-repo dependencies. Where govern
 |  |  / Regulated               |  |                             |  |
 |  |                             |  |  Governance model:          |  |
 |  |  {{ counts.controls }} controls, {{ counts.playbooks_total }} playbooks    |  |  Zone 1 / 2 / 3            |  |
-|  |                             |  |  71 controls (FSI-AgentGov)|  |
+|  |                             |  |  79 controls (FSI-AgentGov)|  |
 |  +-----------------------------+  +-----------------------------+  |
 |                                                                    |
 |  SHARED TOPICS (each repo provides self-contained guidance):       |
@@ -217,7 +217,7 @@ If your organization already uses FSI-AgentGov and is now deploying M365 Copilot
 - [Executive Summary](https://judeper.github.io/FSI-AgentGov/framework/executive-summary/) -- Board-level overview of agent governance
 - [Zones and Tiers](https://judeper.github.io/FSI-AgentGov/framework/zones-and-tiers/) -- Three-zone agent classification model
 - [Governance Fundamentals](https://judeper.github.io/FSI-AgentGov/framework/governance-fundamentals/) -- Core agent governance concepts
-- [Control Catalog](https://judeper.github.io/FSI-AgentGov/controls/) -- 71 agent governance controls
+- [Control Catalog](https://judeper.github.io/FSI-AgentGov/controls/) -- 79 agent governance controls
 
 ---
 
