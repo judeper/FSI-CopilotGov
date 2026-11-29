@@ -120,15 +120,15 @@ Examination-ready
 </div>
 <div class="arch-card arch-pillar">
 <strong>Security</strong>
-16 controls
+17 controls
 </div>
 <div class="arch-card arch-pillar">
 <strong>Compliance</strong>
-15 Controls
+15 controls
 </div>
 <div class="arch-card arch-pillar">
 <strong>Operations</strong>
-15 Controls
+16 controls
 </div>
 </div>
 </div>
@@ -160,14 +160,14 @@ Copilot Chat, Pages
 
 | Site | Description |
 |------|-------------|
-| [FSI Agent Governance](https://judeper.github.io/FSI-AgentGov/) | For Copilot Studio, Agent Builder, and custom AI agents (FSI-AgentGov: 71 controls) |
+| [FSI Agent Governance](https://judeper.github.io/FSI-AgentGov/) | For Copilot Studio, Agent Builder, and custom AI agents (FSI-AgentGov: 79 controls) |
 | [FSI Copilot Governance](https://judeper.github.io/FSI-CopilotGov/) | This site — M365 Copilot governance ({{ counts.controls }} controls) |
 
 ### What This Framework Does *Not* Cover
 
-This framework governs the **Microsoft 365 Copilot surface only**. The following adjacent domains are explicitly **out of scope** here:
+This framework governs the **Microsoft 365 Copilot surface**, including the Copilot-side controls for agents. The following adjacent domains are **out of scope** here:
 
-- **Copilot Studio agents, declarative agents, Agent Builder, custom pro-code agents** — agent registration, risk tiering, environment zoning, model-card review → covered by [FSI-AgentGov](https://github.com/judeper/FSI-AgentGov).
+- **Copilot Studio agents, declarative agents, Agent Builder, custom pro-code agents**, beyond the Copilot-side controls in this framework (for example, Controls 2.14 and 4.14) — agent registration, risk tiering, environment zoning, model-card review → covered by [FSI-AgentGov](https://github.com/judeper/FSI-AgentGov).
 - **Power Platform ALM** — solutions, environment variables, connection references, `deploymentSettings.template.json`, managed-solution promotion, `pac cli` → covered by FSI-AgentGov + Microsoft's [Copilot Studio ALM guidance](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/alm).
 - **Power Platform DLP** (connector classification, environment routing) → covered by FSI-AgentGov.
 - **Tenant identity / Conditional Access design**, privileged identity management, network segmentation → owned by your existing Entra and security-engineering programs.

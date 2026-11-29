@@ -23,8 +23,8 @@ Microsoft 365 Copilot embeds generative AI directly into the applications your w
 - Audit and retention requirements apply to Copilot interactions in regulated contexts
 - Existing oversharing and permission sprawl are magnified, not introduced, by Copilot
 - Agent 365 platform introduces new governance surfaces for managing AI agents across the enterprise, requiring identity management (Entra Agent ID), audit controls, and lifecycle governance
-- Third-party model provider support (Anthropic, xAI) within the Microsoft AI ecosystem creates emerging governance considerations around model selection, data handling, and vendor risk assessment
-- Copilot Chat licensing split (Basic vs. Premium) means organizations must govern both licensed users with full M365 data access and unlicensed users limited to web-only grounding
+- Model-provider terms differ, which matters for model selection, data handling and vendor risk assessment. Claude models from Anthropic run with Anthropic as a Microsoft subprocessor, under the Microsoft Product Terms and DPA, and are on by default for most commercial-cloud tenants; different terms apply to "Anthropic models with Data Retention", which must always be enabled separately. SpaceXAI models, available in Copilot Studio and Copilot Cowork, are hosted by SpaceXAI outside Microsoft as an independent processor: the Product Terms, DPA, data residency commitments and Customer Copyright Commitment don't apply, xAI's Enterprise Terms of Service and Data Processing Addendum govern, and a Global Administrator must opt in.
+- Copilot licensing tiers need separate governance: Copilot Chat (Basic) and Microsoft 365 Copilot (Basic) users get web-grounded chat and can't use organizational data through Microsoft Graph, but they can still bring organizational content into a prompt (for example, by uploading or pasting it, or by working with open content in Outlook or Teams) or use a pay-as-you-go agent that has access to it; Microsoft 365 Copilot (Premium) users also get automatic grounding in work data through Microsoft Graph and Work IQ
 
 ---
 
@@ -38,7 +38,7 @@ Microsoft 365 Copilot embeds generative AI directly into the applications your w
 | 4 | **Web Search Data Leakage** | Copilot web grounding sends tenant context to Bing, potentially exposing confidential terms or client names in search queries | 2.7, 4.2 |
 | 5 | **Sensitivity Label Gaps** | Unlabeled or mislabeled content is treated as accessible by Copilot, resulting in confidential data surfacing in AI-generated responses | 2.2, 2.3 |
 | 6 | **Meeting Transcription Exposure** | Teams meeting transcriptions indexed by Copilot expose spoken content (including off-the-record remarks) to anyone with meeting access | 1.5, 3.2, 4.6 |
-| 7 | **Copilot Pages Data Sprawl** | Copilot Pages create new collaborative content outside traditional governance boundaries, potentially duplicating regulated data without retention controls | 3.2, 4.8 |
+| 7 | **Copilot Pages Data Sprawl** | Copilot Pages may duplicate regulated data into each user's SharePoint Embedded container, which Loop My workspace shares; Purview retention policies for all SharePoint sites apply, but record and regulatory-record labels can't be applied manually, and the handoff when a user leaves is manual | 3.2, 4.8 |
 | 8 | **Hallucination in Regulated Contexts** | Copilot generates plausible but incorrect financial data, regulatory citations, or client information that enters official documents | 3.5, 3.7 |
 | 9 | **Plugin and Connector Data Exposure** | Graph connectors and plugins extend Copilot's data reach beyond M365, potentially grounding responses in unvetted or unclassified external data | 2.13, 4.13 |
 | 10 | **Insufficient Access Governance for Semantic Index** | The Semantic Index indexes all content accessible to the user; without regular access reviews, stale permissions create an expanding attack surface | 1.2, 1.4, 1.6 |
@@ -58,8 +58,8 @@ Microsoft 365 Copilot embeds generative AI directly into the applications your w
 | **SEC Reg S-P** | SEC | Privacy of consumer financial information accessed by Copilot | Control 3.10 |
 | **SEC Reg BI** | SEC | Supervision and best interest when Copilot assists recommendations | Control 3.6 |
 | **Sarbanes-Oxley §§302/404** | Congress | Internal controls over financial data accessed by Copilot | Controls 3.1, 1.3 |
-| **GLBA §501(b)** | FTC | Safeguards for customer information surfaced by Copilot | Controls 2.1, 2.2 |
-| **OCC 2011-12 / SR 11-7** | OCC/Fed | Model risk management considerations for AI-assisted decisions | Control 3.8 |
+| **GLBA §501(b)** | Federal functional regulators, state insurance authorities, and FTC (as applicable by jurisdiction) | Safeguards for customer information surfaced by Copilot | Controls 2.1, 2.2 |
+| **OCC Bulletin 2026-13 (formerly OCC 2011-12) / Fed SR 26-2 (formerly SR 11-7)** | OCC/Fed | Revised interagency model risk management guidance (17 April 2026) that rescinded and replaced the 2011 guidance; generative AI and agentic AI models are outside its scope | Control 3.8 |
 | **CFPB UDAAP** | CFPB | Unfair/deceptive practices in Copilot-assisted customer interactions | Control 3.7 |
 | **FFIEC IT Handbook** | FFIEC | IT examination alignment for AI tools | Control 3.13 |
 
@@ -75,7 +75,7 @@ Microsoft 365 Copilot embeds generative AI directly into the applications your w
 | SEC Reg BI | N/A | Supervisory controls | Best interest documentation |
 | Sarbanes-Oxley §§302/404 | Basic access controls | Segregation of duties | Full ICFR integration |
 | GLBA §501(b) | DLP baseline | Sensitivity labels | Comprehensive safeguards |
-| OCC 2011-12 / SR 11-7 | N/A | Awareness documentation | Formal MRM alignment |
+| OCC Bulletin 2026-13 (formerly OCC 2011-12) / Fed SR 26-2 (formerly SR 11-7) | N/A | Awareness documentation | Record that generative AI and agentic AI models are outside this guidance's scope, and apply the firm's own model risk policy where it covers them |
 
 **Note:** "Baseline" represents minimum viable governance. Organizations subject to specific regulations should target "Recommended" or "Regulated" levels for those requirements. Consult legal counsel for your specific obligations.
 
@@ -166,7 +166,7 @@ See [Operating Model](operating-model.md) for complete RACI matrices.
 | Microsoft Purview | Data governance, audit, eDiscovery, communication compliance | Included in E5 |
 | Microsoft Entra ID P2 | Conditional access, access reviews, identity governance | Included in E5 |
 | Microsoft Sentinel | Advanced security monitoring, analytics | Optional (Regulated recommended) |
-| SharePoint Advanced Management | Restricted Content Discovery, legacy Restricted SharePoint Search, access governance reports | Recommended |
+| SharePoint Advanced Management | Restricted Content Discovery, restricted access control, Data access governance reports | Recommended |
 
 !!! info "Copilot Basic vs. Premium Licensing"
     Microsoft Learn distinguishes **Copilot Chat (Basic)**, **Microsoft 365 Copilot (Basic)**, and **Microsoft 365 Copilot (Premium)** experiences. Tenant Message Center posts MC1253858/MC1253863 should be checked for any April 15, 2026 in-app access change, seat threshold, and affected-app scope. Organizations should plan governance controls for both Basic and Premium populations -- Basic users can still generate content that enters regulated workflows, while Premium users have the full discovery amplification risk profile. See [Adoption Roadmap](adoption-roadmap.md) for licensing transition planning.

@@ -6,14 +6,14 @@ Automation scripts for configuring and monitoring SharePoint Advanced Management
 
 - SharePoint Online Management Shell (latest version)
 - SharePoint Admin role
-- Microsoft Copilot license assigned to at least one user for Copilot-supporting SAM features, or SharePoint Advanced Management add-on license active
+- SharePoint Advanced Management access: an eligible Microsoft 365 base subscription plus either at least one user with a Microsoft Copilot license or the SharePoint Advanced Management Plan 1 add-on (some features, such as restricted site creation, need the add-on)
 
 ## Scripts
 
-### Script 1: Verify SAM Feature Availability
+### Script 1: Review Tenant Sharing and Access Settings
 
 ```powershell
-# Check which SAM features are available and enabled
+# Show tenant sharing and access settings and the Restricted SharePoint Search status (retiring; new enablement blocked from July 31, 2026). This doesn't check which SAM features are enabled.
 # Requires: SharePoint Online Management Shell
 
 Import-Module Microsoft.Online.SharePoint.PowerShell
@@ -21,7 +21,7 @@ Connect-SPOService -Url "https://<tenant>-admin.sharepoint.com"
 
 $tenantSettings = Get-SPOTenant
 
-Write-Host "=== SharePoint Advanced Management Status ==="
+Write-Host "=== Tenant Sharing and Access Settings ==="
 Write-Host "Restricted Search Mode: $(Get-SPOTenantRestrictedSearchMode -ErrorAction SilentlyContinue)"
 Write-Host "Conditional Access Policy: $($tenantSettings.ConditionalAccessPolicy)"
 Write-Host "Allow Downloading NonWeb Viewable: $($tenantSettings.AllowDownloadingNonWebViewableFiles)"
@@ -58,10 +58,10 @@ Write-Host ""
 Write-Host "Review inactive sites in SharePoint admin center > Sites > Active sites > Inactive filter"
 ```
 
-### Script 3: Data Access Governance Report Export
+### Script 3: Site Property Inventory Export
 
 ```powershell
-# Export data access governance report data for compliance documentation
+# Export a site property inventory (sharing, sensitivity label, RCD flag, last content change). This isn't a Data access governance report; run those in the SharePoint admin center under Reports > Data access governance.
 # Requires: SharePoint Online Management Shell
 
 Import-Module Microsoft.Online.SharePoint.PowerShell
@@ -91,27 +91,27 @@ $inactive = ($governanceReport | Where-Object IsInactive).Count
 $sensitive = ($governanceReport | Where-Object { $_.SensitivityLabel -ne "" }).Count
 $rcdEnabled = ($governanceReport | Where-Object { $_.RestrictContentOrg -eq $true }).Count
 
-Write-Host "=== Data Access Governance Summary ==="
+Write-Host "=== Site Property Inventory Summary ==="
 Write-Host "Total sites: $($governanceReport.Count)"
 Write-Host "Inactive sites (>180 days): $inactive"
 Write-Host "Labeled sites: $sensitive"
 Write-Host "Sites with RCD enabled: $rcdEnabled"
 
-$governanceReport | Export-Csv "DataAccessGovernance_$(Get-Date -Format 'yyyyMMdd').csv" -NoTypeInformation
+$governanceReport | Export-Csv "SitePropertyInventory_$(Get-Date -Format 'yyyyMMdd').csv" -NoTypeInformation
 ```
 
 ### Script 4: Configure Restricted Access Control on Sensitive Sites
 
 ```powershell
 # Apply Restricted Access Control (RAC) to sites containing NPI or MNPI
-# RAC enforces a maximum access boundary -- only security group members can access the site
+# RAC limits access to members of the configured groups (up to 10 Microsoft 365 or Microsoft Entra security groups) who also have permission to the content. Configure shared and private channel sites separately; external shared-channel participants aren't evaluated against RAC. By default, users can still share the site and its content with people outside the RAC groups (see AllowSharingOutsideRestrictedAccessControlGroups), and search and Copilot can take time to reflect the policy
 # Requires: SharePoint Online Management Shell
 
 Import-Module Microsoft.Online.SharePoint.PowerShell
 Connect-SPOService -Url "https://<tenant>-admin.sharepoint.com"
 
 $sensitiveSites = Import-Csv "SensitiveSites.csv"
-# CSV must include columns: Url, RestrictedGroupId (the security group ID to enforce as the access boundary)
+# CSV must include columns: Url, RestrictedGroupId (a group to add to the site's RAC policy; on a group-connected site the connected Microsoft 365 group stays a RAC group unless you remove it, so check the groups with Get-SPOSite afterwards)
 
 # Enable RAC at the tenant level (required before per-site RAC can be configured).
 # Microsoft documents that this command might take up to one hour to take effect.
@@ -121,7 +121,7 @@ $configLog = @()
 
 foreach ($site in $sensitiveSites) {
     try {
-        # Enable Restricted Access Control and set the designated security group.
+        # Enable RAC on the site, then add the designated group. The tenant setting above can take up to one hour to take effect; if a site fails here, re-run the script for that site later.
         # A site can have up to 10 Microsoft Entra security groups or Microsoft 365 groups.
         Set-SPOSite -Identity $site.Url -RestrictedAccessControl $true
         Set-SPOSite -Identity $site.Url -AddRestrictedAccessControlGroups $site.RestrictedGroupId
@@ -151,7 +151,7 @@ Write-Host "RAC configuration complete. $($configLog | Where-Object Status -eq '
 ### Script 5: Bulk Configure Site-Level Access Policies
 
 ```powershell
-# Apply conditional access and sharing restrictions to sensitive sites
+# For sensitive sites: allow sharing outside the organization only with external users already in your directory, and allow only limited, web-only access from unmanaged devices. First create the Microsoft Entra Conditional Access policy that uses app-enforced restrictions. WebPreviewableFiles is known to cause problems with PDF and image files.
 # Requires: SharePoint Online Management Shell
 
 Import-Module Microsoft.Online.SharePoint.PowerShell
@@ -188,9 +188,9 @@ $configLog | Export-Csv "SAMSiteConfig_$(Get-Date -Format 'yyyyMMdd').csv" -NoTy
 
 | Task | Frequency | Purpose |
 |------|-----------|---------|
-| SAM Feature Verification | Monthly | Confirm all SAM features remain enabled |
+| Tenant Settings Review | Monthly | Re-run Script 1 and check that tenant sharing and access settings haven't changed unexpectedly |
 | Inactive Site Review | Monthly | Identify and act on inactive sites |
-| Data Access Governance Export | Quarterly | Generate compliance evidence reports including RCD status |
+| Site Property Inventory Export | Quarterly | Export site properties, including RCD status, to review alongside the Data access governance reports |
 | RAC Group Membership Review | Quarterly (Regulated) | Verify security group membership for all RAC-enabled sites |
 
 ## Next Steps
