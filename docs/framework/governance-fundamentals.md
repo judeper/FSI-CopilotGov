@@ -67,7 +67,7 @@ FSI-CopilotGov is intentionally scoped to the **Microsoft 365 Copilot surface** 
 |---|---|
 | Copilot Studio and Agent Builder agent build/lifecycle governance — Power Platform environment zoning, custom or pro-code agent ALM, model-card review, tool approval, and lifecycle promotion | [FSI-AgentGov](https://github.com/judeper/FSI-AgentGov) |
 | Power Platform ALM (solutions, environment variables, connection references, `deploymentSettings.template.json`, managed-solution promotion, `pac cli`) | [FSI-AgentGov](https://github.com/judeper/FSI-AgentGov) and Microsoft's [Copilot Studio ALM guidance](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/alm) |
-| Agent registry, model cards, Responsible-AI evaluation packets, SR 11-7-style model-risk evidence | [FSI-AgentGov](https://github.com/judeper/FSI-AgentGov) (planned) |
+| Agent registry, model cards, Responsible-AI evaluation packets, model-risk evidence under the firm's own model risk management policy | [FSI-AgentGov](https://github.com/judeper/FSI-AgentGov) (planned) |
 | Power Platform DLP policies (connector classification, environment routing) | [FSI-AgentGov](https://github.com/judeper/FSI-AgentGov) |
 | Tenant identity/Conditional Access design, privileged identity management, network segmentation | Your existing Entra and security-engineering programs |
 | Records management, supervisory policy authoring, regulatory exam response | Your compliance / legal / RIM programs (this framework provides the *evidence plumbing*, not the policy text) |
@@ -204,7 +204,7 @@ Each of the {{ counts.controls }} controls in this framework provides implementa
 - Information barriers between business units
 - Web search controls or restrictions
 - Restricted SharePoint Search for high-sensitivity sites
-- Model risk management documentation (where applicable under OCC 2011-12)
+- Model risk management documentation (where applicable under the firm's own model risk management policy)
 - Sentinel integration for advanced monitoring
 - Documented examination response procedures
 

@@ -137,7 +137,7 @@ Requires financial institutions to develop, implement, and maintain a comprehens
 
 ---
 
-## OCC Bulletin 2011-12 / Fed SR 11-7 — Model Risk Management (legacy citations; superseded April 2026 by SR 26-2 / OCC Bulletin 2026-13, which excludes generative and agentic AI — Copilot governance therefore continues to apply SR 11-7 / OCC Bulletin 2011-12 principles as the most recent applicable guidance, see [Control 3.8](../controls/pillar-3-compliance/3.8-model-risk-management.md))
+## OCC Bulletin 2026-13 / Fed SR 26-2 — Model Risk Management (generative and agentic AI models are outside its scope; Copilot governance follows the firm's own policy, see [Control 3.8](../controls/pillar-3-compliance/3.8-model-risk-management.md))
 
 Provides guidance on model risk management for banking organizations.
 
@@ -191,9 +191,9 @@ Controls that appear across the most regulations should be prioritized for imple
 | Control 3.11 (Record Keeping) | 4 | FINRA 4511, SEC 17a-3, SEC 17a-4, SOX |
 | Control 2.1 (DLP Policies) | 5 | Reg S-P, SOX, GLBA, FFIEC, Interagency AI |
 | Control 3.6 (Supervision and Oversight) | 5 | FINRA 3110, 2210, SEC 17a-3, Reg BI, CFPB UDAAP |
-| Control 3.8 (Model Risk Management) | 4 | OCC 2011-12, Reg BI, CFPB UDAAP, Interagency AI |
+| Control 3.8 (Model Risk Management) | 4 | OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope), Reg BI, CFPB UDAAP, Interagency AI |
 | Control 1.12 (Training and Awareness) | 4 | FINRA 3110, Reg BI, OCC 2011-12, Interagency AI |
-| Control 3.12 (Evidence Collection) | 4 | SEC 17a-3, SEC 17a-4, SOX, OCC 2011-12 |
+| Control 3.12 (Evidence Collection) | 4 | SEC 17a-3, SEC 17a-4, SOX, OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope) |
 | Control 3.4 (Communication Compliance) | 5 | FINRA 3110, 2210, SEC 17a-3, SEC 17a-4 (off-channel enforcement), CFPB UDAAP |
 | Control 3.5 (FINRA 2210 Compliance) | 4 | FINRA 2210, SEC Reg BI, CFPB UDAAP, Interagency AI |
 | Control 3.7 (Regulatory Reporting) | 3 | FINRA 2210, CFPB UDAAP, Interagency AI |

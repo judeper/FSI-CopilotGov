@@ -22,7 +22,7 @@ Connect-MgGraph -Scopes "Directory.Read.All", "Reports.Read.All"
 
 ```powershell
 # Export all users with Microsoft 365 Copilot license, grouped by department
-# Feeds MRM requirement: AI tool inventory (OCC 2011-12 Section III.A)
+# Feeds the MRM process: AI tool inventory
 Connect-MgGraph -Scopes "Directory.Read.All"
 
 $copilotSkuPartNumbers = @("M365_Copilot", "Microsoft_365_Copilot", "MICROSOFT_365_COPILOT")
@@ -61,7 +61,7 @@ Write-Host "AI inventory export complete — attach to MRM documentation" -Foreg
 
 ```powershell
 # Verify that required Copilot controls are active: audit logging, DLP, retention
-# Feeds MRM requirement: Control environment documentation (OCC 2011-12 Section III.B)
+# Feeds the MRM process: Control environment documentation
 
 Import-Module ExchangeOnlineManagement
 Connect-IPPSSession
@@ -108,7 +108,7 @@ Write-Host "`nInclude output in MRM control environment section" -ForegroundColo
 
 ```powershell
 # Export Copilot usage data for MRM ongoing monitoring
-# Feeds MRM requirement: Ongoing monitoring plan (OCC 2011-12 Section III.C)
+# Feeds the MRM process: Ongoing monitoring plan
 Connect-MgGraph -Scopes "Reports.Read.All"
 
 # Summary usage report (available periods: D7, D30, D90, D180)
@@ -132,7 +132,7 @@ Write-Host "`nAttach usage reports to MRM periodic review documentation" -Foregr
 
 ```powershell
 # Export Copilot audit data with risk indicators for MRM documentation
-# Feeds MRM requirement: Risk indicators and escalation (OCC 2011-12 Section III.D)
+# Feeds the MRM process: Risk indicators and escalation
 
 Import-Module ExchangeOnlineManagement
 Connect-IPPSSession

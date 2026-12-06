@@ -216,10 +216,10 @@ Requires broker-dealers to make and preserve books and records as prescribed. Co
 Federal law requiring financial institutions to explain their information-sharing practices and safeguard sensitive data. Section 501(b) requires institutions to develop a comprehensive information security program.
 
 ### OCC (Office of the Comptroller of the Currency)
-Federal agency that charters, regulates, and supervises national banks and federal savings associations. Issues guidance including OCC Bulletin 2011-12 on model risk management.
+Federal agency that charters, regulates, and supervises national banks and federal savings associations. Issues guidance including OCC Bulletin 2026-13 on model risk management. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
-### OCC Bulletin 2011-12 / Fed SR 11-7 — Model Risk Management
-Guidance on sound model risk management practices for banking organizations. Copilot may be considered a "model" under this guidance, requiring inventory, validation, monitoring, and governance documentation.
+### OCC Bulletin 2026-13 / Fed SR 26-2 — Model Risk Management
+Revised interagency guidance on sound model risk management practices for banking organizations (April 2026). It does not set forth enforceable standards or prescriptive requirements, and generative AI and agentic AI models, such as Copilot, are not within its scope.
 
 ### SEC (Securities and Exchange Commission)
 Federal agency that regulates securities markets and protects investors. Issues rules governing record-keeping (17a-3/4), privacy (Reg S-P), and best interest (Reg BI).
@@ -240,7 +240,7 @@ Requires broker-dealers, investment companies, and investment advisers to protec
 Federal law establishing requirements for public company financial reporting, internal controls, and corporate governance. Sections 302 and 404 require CEO/CFO certification of internal controls and auditor attestation.
 
 ### SR 11-7
-Federal Reserve Supervision and Regulation Letter 11-7, "Guidance on Model Risk Management." Companion guidance to OCC 2011-12, providing identical model risk management expectations for Fed-supervised institutions.
+Superseded Federal Reserve letter on model risk management; see OCC Bulletin 2026-13 / Fed SR 26-2.
 
 ### UDAAP (Unfair, Deceptive, or Abusive Acts or Practices)
 Prohibition under federal consumer financial protection law against unfair, deceptive, or abusive acts or practices. AI-generated communications and recommendations may be evaluated under UDAAP standards.

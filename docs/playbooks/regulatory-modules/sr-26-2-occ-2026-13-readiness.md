@@ -9,10 +9,10 @@ Guidance for FSI organizations navigating the April 2026 interagency model-risk 
 
 ## Background
 
-In April 2026, the Federal Reserve Board issued **SR 26-2** and the OCC issued **OCC Bulletin 2026-13**, updating the interagency framework for model risk management. These issuances supersede the prior guidance:
+In April 2026, the Federal Reserve Board issued **SR 26-2** and the OCC issued **OCC Bulletin 2026-13**, updating the interagency framework for model risk management. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
-- **SR 11-7** (Federal Reserve, April 2011) — Guidance on Model Risk Management
-- **OCC Bulletin 2011-12** (OCC, April 2011) — Sound Practices for Model Risk Management
+- Federal Reserve guidance on model risk management (April 2011), superseded by SR 26-2
+- OCC sound practices for model risk management (April 2011), rescinded by OCC Bulletin 2026-13
 
 ### The Generative AI Exclusion
 
@@ -21,12 +21,12 @@ SR 26-2 and OCC Bulletin 2026-13 **explicitly exclude generative AI and agentic 
 **What this means for Copilot governance:**
 
 - Microsoft 365 Copilot, as a generative AI system, is **not governed by SR 26-2 / OCC 2026-13**
-- The prior guidance (SR 11-7 / OCC Bulletin 2011-12) remains the **most recent applicable interagency guidance** for generative AI model-risk management
-- Organizations should continue applying SR 11-7 / OCC 2011-12 principles to their Copilot deployments until separate generative AI guidance is issued
-- The exclusion does not mean generative AI is unregulated — it means the agencies have deferred comprehensive guidance to a future issuance
+- The revised guidance does not cover generative AI, and the prior guidance has been replaced; firms govern generative AI model risk under their own model risk management policies
+- Organizations can apply model risk management principles to Copilot deployments under their own policies, and monitor agency communications on AI
+- The exclusion does not mean generative AI is unregulated; other applicable laws, regulations, and the firm's own policies continue to apply
 
 !!! info "Regulatory Timeline"
-    The interagency agencies have indicated that separate generative AI model-risk guidance is under development. FSI organizations should monitor Federal Reserve, OCC, and FDIC communications for the forthcoming generative AI framework. Until that guidance is issued, SR 11-7 / OCC 2011-12 principles remain the applicable standard.
+    The agencies have said they plan to issue a request for information that addresses model risk management and banks’ use of AI, including generative AI and agentic AI. FSI organizations should monitor Federal Reserve, OCC, and FDIC communications. Until then, each firm governs generative AI model risk under its own model risk management policy.
 
 ---
 
@@ -34,13 +34,13 @@ SR 26-2 and OCC Bulletin 2026-13 **explicitly exclude generative AI and agentic 
 
 ### What SR 26-2 / OCC 2026-13 Changes (for Traditional Models)
 
-| Area | Prior (SR 11-7 / OCC 2011-12) | Updated (SR 26-2 / OCC 2026-13) |
+| Area | Prior guidance (2011) | Revised guidance (SR 26-2 / OCC 2026-13) |
 |------|-------------------------------|----------------------------------|
-| **Scope** | Models used for decision-making, financial reporting, regulatory compliance | Same, but with explicit exclusions for generative AI and agentic AI |
-| **Validation requirements** | Effective challenge, independent validation | Enhanced validation frequency and documentation requirements |
-| **Board oversight** | General board awareness | Strengthened board reporting and accountability requirements |
+| **Scope** | Models used for decision-making, financial reporting, regulatory compliance | Risk-based; expected to be most relevant to banking organizations with over $30 billion in total assets; generative AI and agentic AI models are outside its scope |
+| **Validation** | Effective challenge, independent validation | Model validation and monitoring, including validating conceptual soundness and outcomes analyses, tailored to the organization’s model risk profile |
+| **Governance** | General board awareness | Governance and controls, including clear policies and roles and responsibilities |
 | **Third-party model risk** | General vendor risk | More detailed third-party model due diligence and ongoing monitoring |
-| **Inventory requirements** | Model inventory recommended | Model inventory mandated with specific metadata fields |
+| **Enforceability** | Supervisory guidance | Does not set forth enforceable standards or prescriptive requirements |
 
 ### What Does NOT Change for Copilot (Generative AI Remains Under SR 11-7 / OCC 2011-12)
 
@@ -65,19 +65,19 @@ Separate the firm's AI/model inventory into two categories:
 
 | Category | Applicable Guidance | Action Required |
 |----------|--------------------|--------------------|
-| **Traditional models** (credit scoring, pricing, fraud detection, AML, valuation) | SR 26-2 / OCC 2026-13 | Update model-risk policies and validation procedures to meet the new requirements |
+| **Traditional models** (credit scoring, pricing, fraud detection, AML, valuation) | SR 26-2 / OCC 2026-13 | Review model-risk policies and validation procedures against the revised guidance |
 | **Generative and agentic AI** (Microsoft 365 Copilot, Copilot Studio agents, third-party LLMs) | SR 11-7 / OCC 2011-12 (interim) | Continue applying current model-risk principles; prepare for future generative AI guidance |
 
 ### Step 2: Update Model-Risk Policies
 
 - Revise the firm's model-risk management policy to reference SR 26-2 / OCC 2026-13 for traditional models
-- Add an explicit section documenting the generative AI exclusion and the interim application of SR 11-7 / OCC 2011-12 principles to Copilot and other generative AI tools
+- Add an explicit section documenting the generative AI exclusion and how the firm's own model risk management policy applies to Copilot and other generative AI tools
 - Document the rationale for the classification decision in examination-ready format
 
 ### Step 3: Review Model Inventory Documentation
 
 - Verify that Microsoft 365 Copilot is documented in the firm's model or AI system inventory
-- Confirm the inventory entry references SR 11-7 / OCC 2011-12 as the applicable guidance (not SR 26-2)
+- Confirm the inventory entry records that generative AI is outside SR 26-2 / OCC 2026-13 and names the firm's own model risk management policy as the governing framework
 - Document any Copilot Tuning deployments with tuning corpus metadata, snapshot versions, and approval chains
 - Include third-party model providers (Anthropic, xAI) if enabled, with data flow documentation
 
@@ -86,7 +86,7 @@ Separate the firm's AI/model inventory into two categories:
 - Establish a monitoring process for Federal Reserve, OCC, and FDIC communications regarding generative AI model-risk guidance
 - Identify the team responsible for analyzing and implementing new generative AI guidance when issued
 - Consider whether current Copilot governance controls (this framework) provide a defensible baseline that demonstrates proactive risk management
-- Document the firm's position: "We are applying SR 11-7 / OCC 2011-12 principles as interim guidance pending separate generative AI issuance"
+- Document the firm's position: "We govern generative AI model risk under our own model risk management policy; SR 26-2 / OCC 2026-13 states that generative AI models are outside its scope"
 
 ### Step 5: Examination Readiness
 
@@ -94,8 +94,8 @@ Prepare documentation that demonstrates:
 
 1. **Awareness** — The firm is aware of SR 26-2 / OCC 2026-13 and the explicit generative AI exclusion
 2. **Classification** — The firm has classified its AI systems and applied the correct guidance to each category
-3. **Interim framework** — The firm continues to apply SR 11-7 / OCC 2011-12 principles to Copilot and generative AI systems as interim guidance
-4. **Monitoring posture** — The firm is actively monitoring for forthcoming generative AI-specific guidance
+3. **Internal framework** — The firm applies the firm's own model risk management policy to Copilot and other generative AI systems
+4. **Monitoring posture** — The firm is actively monitoring agency communications on generative AI model risk
 5. **Controls in place** — The firm has implemented governance controls for Copilot (this framework) that demonstrate proactive model-risk management
 
 ---
@@ -104,10 +104,10 @@ Prepare documentation that demonstrates:
 
 When discussing Copilot model-risk governance during regulatory examinations:
 
-- "We classify Microsoft 365 Copilot as a generative AI system, which is explicitly excluded from SR 26-2 / OCC 2026-13. We continue to apply SR 11-7 / OCC Bulletin 2011-12 principles as the most recent applicable interagency guidance for generative AI model risk."
-- "Our Copilot deployment is documented in our AI system inventory with risk assessment, output validation procedures, and ongoing monitoring — consistent with the SR 11-7 / OCC 2011-12 framework."
-- "We are monitoring Federal Reserve, OCC, and FDIC communications for the forthcoming generative AI model-risk guidance and have identified the team responsible for implementation when it is issued."
-- "For third-party model providers enabled within Copilot (Anthropic, xAI), we apply both SR 11-7 / OCC 2011-12 model-risk principles and OCC Bulletin 2023-17 third-party risk management requirements."
+- "We classify Microsoft 365 Copilot as a generative AI system, which SR 26-2 / OCC 2026-13 states is outside its scope. We govern its model risk under our own model risk management policy."
+- "Our Copilot deployment is documented in our AI system inventory with risk assessment, output validation procedures, and ongoing monitoring under our own model risk management policy."
+- "We are monitoring Federal Reserve, OCC, and FDIC communications on generative AI model risk, including the planned request for information on banks’ use of AI, and have identified the team responsible for responding."
+- "For third-party model providers enabled within Copilot (Anthropic, xAI), we apply our own model risk management policy and OCC Bulletin 2023-17 third-party risk management guidance."
 
 ---
 

@@ -90,8 +90,8 @@ Audit logging, retention, eDiscovery, communication compliance, FINRA/SEC record
 | [ ] | 3.5 | FINRA 2210 Compliance | Reg | | | Content standards and pre-review requirements for Copilot-drafted customer communications |
 | [ ] | 3.6 | Supervision and Oversight | Reg | | | Written supervisory procedures and qualified supervisor assignment for Copilot usage (FINRA 3110) |
 | [ ] | 3.7 | Regulatory Reporting | R | | | Compliance reporting obligations, automated report generation, and CFPB UDAAP considerations |
-| [ ] | 3.8 | Model Risk Management | Reg | | | MRM framework alignment (OCC 2011-12 / SR 11-7) for Copilot as vendor-provided AI model |
-| [ ] | 3.8a | Generative AI Model Governance | Reg | | | GenAI overlay synthesizing SR 11-7 / 2011-12 with NIST AI RMF and ISO/IEC 42001 (post-SR 26-2 transition) |
+| [ ] | 3.8 | Model Risk Management | Reg | | | MRM framework alignment under the firm's own model risk management policy for Copilot as vendor-provided AI model |
+| [ ] | 3.8a | Generative AI Model Governance | Reg | | | GenAI overlay combining the firm's model risk management practices with NIST AI RMF and ISO/IEC 42001 (generative AI is outside SR 26-2 / OCC Bulletin 2026-13) |
 | [ ] | 3.9 | AI Disclosure and Transparency | Reg | | | AI disclosure requirements, SEC Marketing Rule compliance, and anti-AI-washing controls |
 | [ ] | 3.10 | SEC Reg S-P Privacy | Reg | | | Copilot access to consumer financial information and NPI safeguard requirements |
 | [ ] | 3.11 | Record Keeping | B | | | SEC 17a-3/4 and FINRA 4511 record-keeping for Copilot interactions (WORM, metadata, chain of custody) |

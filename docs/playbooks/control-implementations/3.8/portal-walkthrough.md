@@ -33,7 +33,7 @@ Step-by-step portal configuration for aligning Microsoft 365 Copilot governance 
    - Include output monitoring schedule and vendor due diligence review cadence
 
    **Path C — Regulated institutions with client-facing or lending Copilot use (Tier 1 / High, if approved by legal/MRM owners):**
-   - Create a full model inventory entry with the firm's approved MRM fields (historical OCC 2011-12 fields may be used as an internal-policy reference where approved)
+   - Create a full model inventory entry with the firm's approved MRM fields
    - Include validation plan, output monitoring metrics, fair lending testing protocol, and governance chain
    - Schedule quarterly output review and annual comprehensive MRM assessment
 
@@ -44,7 +44,7 @@ Step-by-step portal configuration for aligning Microsoft 365 Copilot governance 
 **Portal:** Microsoft Purview portal
 **Path:** Solutions > Compliance Manager > Assessments > Create assessment
 
-1. Create a custom assessment for "OCC 2011-12 Model Risk Management".
+1. Create a custom assessment for "Copilot Model Risk Management" based on the firm's own model risk management policy.
 2. Map the following improvement actions to Copilot controls:
    - Model validation documentation
    - Ongoing monitoring procedures
@@ -88,7 +88,7 @@ Step-by-step portal configuration for aligning Microsoft 365 Copilot governance 
 
 - **OCC Bulletin 2026-13 / Federal Reserve SR 26-2** — Current revised model-risk-management context; generative and agentic AI are outside the guidance's scope
 - **OCC Bulletin 2025-26** — Community-bank proportionality clarification; use only as part of a documented firm-policy rationale
-- **Historical SR 11-7 / OCC Bulletin 2011-12 principles** — Voluntary internal-policy reference only unless legal/MRM owners approve a current supervisory-source mapping for Copilot
+- **The firm's own model risk management policy** — Sets the Copilot model risk approach, since generative and agentic AI models are outside the revised guidance's scope
 - **OCC Third-Party Risk Management** — Provides a vendor-risk reference for AI services; applicability: confirm
 
 ## Next Steps

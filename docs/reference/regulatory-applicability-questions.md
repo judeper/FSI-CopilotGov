@@ -111,7 +111,7 @@ This appendix captures open applicability questions that each firm should resolv
 
 ## Control 3.8 — Model Risk Management
 
-1. Does the framework intentionally adopt SR 11-7/OCC 2011-12 principles as a voluntary internal policy derived from historical guidance, despite their supersession/rescission, or does it assert that those principles remain current supervisory guidance for generative AI? If voluntary, authorize wording that distinguishes internal policy from current agency guidance. If current supervisory guidance is intended, counsel/regulatory affairs must provide a current primary source.
+1. Does the firm adopt any model risk management principles for generative AI as a voluntary internal policy? Because the revised interagency guidance (OCC Bulletin 2026-13 / Federal Reserve SR 26-2) states that generative AI and agentic AI models are not within its scope, authorize wording that distinguishes internal policy from current agency guidance. If current supervisory guidance is intended, counsel/regulatory affairs must provide a current primary source.
 2. Are the Tier 1/2/3 mapping, validation cadence, numeric thresholds, and examination package mandatory firm policy, nonbinding examples, or claims about regulator expectations? For each, choose one: (1) approved internal standard and identify the approving governance body; (2) illustrative example and remove `required`, `most common`, `consensus`, and examiner-prediction wording; or (3) regulatory expectation and supply the current primary source.
 3. Which approved Copilot use cases actually participate in a credit or housing decision rather than merely drafting text?
 4. Which entity types are in scope—bank, broker-dealer, adviser, mortgage lender, or multiple regulated entities?

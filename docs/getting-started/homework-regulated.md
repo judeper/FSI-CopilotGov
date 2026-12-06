@@ -7,7 +7,7 @@ description: Pre-session tasks for the Regulated governance tier across all 14 C
 
 The Regulated tier is scoped for institutions subject to layered supervisory regimes — OCC-chartered banks, FINRA-member broker-dealers, SEC-registered investment advisers, NAIC-regulated insurers, and state-regulated trust companies. It assumes Baseline and Recommended controls are in place and focuses on evidentiary depth, model-risk rigor, and examiner-ready documentation.
 
-This homework supports engagements where the working session will produce artifacts that may be cited in examiner requests. It helps meet expectations set in **12 CFR part 30, appendix D (OCC Heightened Standards)**, **SR 11-7 / OCC Bulletin 2011-12** for model risk, **FFIEC IT Examination Handbook** modules, and **GLBA §501(b)** safeguarding obligations. Organizations should verify that artifacts are classified and distributed only per internal legal-hold and confidentiality policy, and that evidence intended for examiners is produced through the institution's official regulatory-examination channel.
+This homework supports engagements where the working session will produce artifacts that may be cited in examiner requests. It helps meet expectations set in **12 CFR part 30, appendix D (OCC Heightened Standards)**, **FFIEC IT Examination Handbook** modules, and **GLBA §501(b)** safeguarding obligations, and supports the firm's own model risk management policy. Organizations should verify that artifacts are classified and distributed only per internal legal-hold and confidentiality policy, and that evidence intended for examiners is produced through the institution's official regulatory-examination channel. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
 ---
 
@@ -59,7 +59,7 @@ This homework supports engagements where the working session will produce artifa
 
 ## Compliance Officer
 
-- Produce the **model-risk management file** per SR 11-7 / OCC Bulletin 2011-12 for each Copilot use case classified as a model: purpose, data inputs, validation plan, monitoring cadence, independent review sign-off (Control 3.8).
+- Produce the **model-risk management file** under the firm's own model risk management policy for each Copilot use case classified as a model: purpose, data inputs, validation plan, monitoring cadence, independent review sign-off (Control 3.8).
 - Export **supervision evidence** under FINRA Rule 3110 — supervisory systems and WSPs — for Copilot-assisted registered-representative communications, where applicable (Control 3.6).
 - Produce **FINRA Rule 2210** communications-review evidence for Copilot-drafted retail communications, where applicable (Control 3.5).
 - Capture **AI disclosure** language currently deployed to customers and employees (Control 3.9).

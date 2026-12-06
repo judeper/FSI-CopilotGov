@@ -65,7 +65,7 @@ Both repositories are **standalone** -- no cross-repo dependencies. Where govern
 | Power Platform environments | Managed Environments, environment groups |
 | DLP connector policies | Data boundary enforcement for agents |
 | Agent lifecycle management | Creation, testing, deployment, monitoring, retirement |
-| Model risk management | OCC 2011-12 / SR 11-7 alignment for AI agents |
+| Model risk management | Model risk management for AI agents under the firm's own policy |
 | Multi-agent orchestration | Governance of agent-to-agent interactions |
 | SharePoint as agent knowledge source | Pillar 4 (SharePoint-specific agent controls) |
 | Microsoft-built Copilot chat experiences (Researcher, Analyst, Facilitator) | Usage oversight and access decisions for first-party experiences surfaced in Copilot Chat |
@@ -132,7 +132,7 @@ Both repositories are **standalone** -- no cross-repo dependencies. Where govern
 | Deploying Agent Builder agents | M365 agent governance |
 | Configuring Managed Environments for agent hosting | Power Platform environment governance |
 | Implementing DLP connector policies for agent data boundaries | Agent-specific DLP controls |
-| Conducting model risk management for AI agents | OCC 2011-12 / SR 11-7 agent alignment |
+| Conducting model risk management for AI agents | Agent model risk management under the firm's own policy |
 | Governing multi-agent orchestration | Agent-to-agent interaction governance |
 | Governing Researcher and Analyst usage within Copilot Chat | Core Copilot chat experience governance |
 | Implementing Agent 365, Registry, templates, or large-scale agent lifecycle controls | Agent governance control plane and lifecycle |

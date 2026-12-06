@@ -128,7 +128,7 @@ $retentionSummary
 $labelSummary
 
 ### Risk Management
-- **Risk Assessment Methodology:** OCC 2011-12 aligned model risk framework
+- **Risk Assessment Methodology:** Firm model risk management framework
 - **Risk Rating:** Medium — supervised AI assistant with governance controls
 - **Assessment Date:** $(Get-Date -Format "yyyy-MM-dd")
 - **Next Assessment Due:** $((Get-Date).AddMonths(6).ToString("yyyy-MM-dd"))

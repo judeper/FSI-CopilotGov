@@ -127,7 +127,7 @@ Segment 4: Compliance
 |-----------|--------|
 | **Institution type** | National bank or state-chartered bank |
 | **Primary regulators** | OCC (national) or state regulator + Fed/FDIC |
-| **Key regulations** | OCC 2011-12 / SR 11-7, GLBA §501(b), FFIEC, Sarbanes-Oxley §§302/404 |
+| **Key regulations** | OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope), GLBA §501(b), FFIEC, Sarbanes-Oxley §§302/404 |
 | **Governance level** | Recommended to Regulated (depending on asset size) |
 | **Risk factors** | Model risk management, consumer data protection, IT examination readiness, third-party AI risk |
 | **Typical user groups** | Loan officers, branch operations, commercial banking, treasury, risk management, internal audit |
@@ -191,7 +191,7 @@ Actions:
 
 ### Model Risk Management Documentation
 
-For OCC 2011-12 / SR 11-7 compliance, document Copilot in the model inventory:
+Document Copilot in the model inventory under the firm's own model risk management policy, with the details below. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
 | Field | Value |
 |-------|-------|
@@ -405,7 +405,7 @@ Insurance companies face unique challenges due to state-by-state regulatory vari
 | Third-party plugins | Off | Off | Off | Off |
 | Graph connectors | Off | Review individually | Review individually | Review individually |
 | User-created agents | Off | Off | Off | Off |
-| Model risk documentation | Required (may apply) | Required (OCC/SR 11-7) | Optional | Optional |
+| Model risk documentation | Required (may apply) | Required (firm's own model risk management policy) | Optional | Optional |
 | Key DLP focus | MNPI, account numbers, communications | Consumer NPI, loan data | Client portfolio, recommendations | Policyholder PII, claims, underwriting |
 | Primary record-keeping | FINRA 4511, SEC 17a-4 | GLBA, SOX, FFIEC | SEC rules, Reg S-P | State laws, NAIC Model Law |
 

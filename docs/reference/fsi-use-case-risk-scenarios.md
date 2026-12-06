@@ -101,7 +101,7 @@ Copilot in Teams meetings generating transcripts, summaries, action items, and v
 
 | Use Case | Critical Controls | Key Regulations |
 |----------|------------------|-----------------|
-| **AML/Fraud** | 3.8, 3.1, 3.11, 2.4, 3.10 | BSA, SR 11-7 / OCC 2011-12 |
+| **AML/Fraud** | 3.8, 3.1, 3.11, 2.4, 3.10 | BSA, OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope) |
 | **Client Communications** | 3.5, 3.6, 3.4, 3.11, 2.1, 3.9 | FINRA 2210, Reg BI |
 | **Investment Research** | 2.4, 2.6, 3.8, 1.4 | FINRA 5280, SR 11-7 / OCC 2011-12 |
 | **Financial Reporting** | 3.12, 3.1, 2.4, 3.2 | SOX 302/404 |
