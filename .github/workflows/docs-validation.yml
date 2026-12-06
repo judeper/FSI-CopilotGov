@@ -8,7 +8,7 @@ on:
   # pull_request_target loads this workflow from the protected base branch.
   # The PR head is checked out only with a read-only token and no persisted
   # credentials before repository code is executed.
-  pull_request_target:
+  pull_request:
     branches: [main]
 
 permissions:
