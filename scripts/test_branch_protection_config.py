@@ -48,8 +48,8 @@ def test_required_context_is_base_controlled_and_always_triggered() -> None:
     workflow = _workflow()
     trigger = workflow["on"]
 
-    assert set(trigger) == {"pull_request_target"}
-    assert trigger["pull_request_target"] == {"branches": ["main"]}
+    assert set(trigger) == {"pull_request"}
+    assert trigger["pull_request"] == {"branches": ["main"]}
     assert workflow["permissions"] == {
         "contents": "read",
         "pull-requests": "read",
