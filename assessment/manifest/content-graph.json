@@ -53,7 +53,6 @@
       "regulatory_references": [
         "GLBA §501(b)",
         "FFIEC IT Handbook (Information Security Booklet)",
-        "SR 11-7 / OCC Bulletin 2011-12",
         "OCC Bulletin 2023-17",
         "Sarbanes-Oxley §§302/404 (where applicable to ICFR)"
       ]
@@ -254,7 +253,7 @@
       "last_verified": "2026-09-22",
       "regulatory_references": [
         "GLBA §501(b)",
-        "SR 11-7 / OCC Bulletin 2011-12 (interim — applicable to genAI per the 2026-13 exclusion)",
+        "OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope)",
         "Interagency RFI on AI (2023)"
       ]
     },
@@ -674,11 +673,9 @@
       "path": "docs/controls/pillar-3-compliance/3.8a-generative-ai-model-governance.md",
       "last_verified": "2026-09-22",
       "regulatory_references": [
-        "SR 26-2 / OCC Bulletin 2026-13 (April 2026 interagency guidance — Copilot excluded as generative AI; this control applies SR 11-7 / OCC Bulletin 2011-12 principles synthesized with NIST AI RMF 1.0 and ISO/IEC 42001 as the most-recent applicable interim framework)",
+        "OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope)",
         "NIST AI RMF 1.0",
-        "ISO/IEC 42001 (AI Management Systems)",
-        "Federal Reserve SR 11-7 (interim principles)",
-        "OCC Bulletin 2011-12 (interim principles)"
+        "ISO/IEC 42001 (AI Management Systems)"
       ]
     },
     {
