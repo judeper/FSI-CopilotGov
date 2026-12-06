@@ -64,7 +64,7 @@ Owns deeper DLP, retention, eDiscovery, and communication compliance (2.1, 3.2, 
 ## Compliance Officer
 
 - Draft the **AI disclosure and transparency** customer-communications review (Control 3.9) and map to any FINRA Rule 2210 communications touched by Copilot drafting assistance (Control 3.5).
-- Produce **model risk management** documentation status aligned with SR 11-7 / OCC Bulletin 2011-12 for each Copilot use case classified as a model (Control 3.8).
+- Produce **model risk management** documentation status under the firm's own model risk management policy for each Copilot use case classified as a model (Control 3.8).
 - Capture **supervision and oversight** evidence per FINRA Rule 3110 — supervisory systems / WSPs — where applicable to Copilot-assisted communications (Control 3.6).
 - Download the role checklist: [compliance-officer-checklist.xlsx](../assessment/templates/compliance-officer-checklist.xlsx).
 

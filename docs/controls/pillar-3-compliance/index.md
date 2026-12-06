@@ -26,7 +26,7 @@ Key regulatory drivers for compliance and audit:
 - **Sarbanes-Oxley §§302/404 (where applicable to ICFR):** Internal control requirements for financial reporting that extend to AI-assisted document generation and financial analysis workflows.
 - **FINRA 3110/3120:** Supervisory obligations requiring written supervisory procedures, qualified supervision, and annual testing for all forms of communication -- including Copilot-assisted communications.
 - **FINRA 2210:** Communications with the public rules that apply when Copilot drafts or assists with customer-facing materials.
-- **SR 11-7 / OCC Bulletin 2011-12:** Model risk management guidance applicable to Copilot as a vendor-provided AI model used in financial decision-making contexts.
+- **OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope):** Microsoft 365 Copilot is outside the scope of this guidance. A firm governs Copilot model risk under its own model risk management policy (Control 3.8).
 - **GLBA / SEC Reg S-P:** Privacy of consumer financial information requirements that govern how Copilot accesses and processes nonpublic personal information.
 
 ---

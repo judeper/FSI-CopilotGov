@@ -35,7 +35,7 @@ Guide for responding to FINRA, SEC, OCC, and other regulatory examination reques
 - Third-party risk management (OCC Bulletin 2023-17 (Interagency TPRM Guidance))
 - IT risk management and heightened standards
 - Operational resilience
-- Model risk management (SR 11-7 applicability to AI)
+- Model risk management (the firm's own policy for AI; OCC Bulletin 2026-13 / Federal Reserve SR 26-2 places generative and agentic AI models outside its scope)
 
 **Key evidence:** Vendor risk assessment for Microsoft AI, IT governance documentation, operational procedures, model risk assessment (if applicable).
 

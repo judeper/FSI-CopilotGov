@@ -56,7 +56,7 @@ Common issues and resolution steps for model risk management compliance related 
   4. If examiners challenge the proportionality determination, present the documented rationale — the quality of the documentation matters as much as the tier selected.
   5. For institutions uncertain about the correct approach: consult with outside counsel or regulatory advisory specialists familiar with OCC model risk management examination practice.
 
-### Issue 6: Copilot Model Status Under SR 11-7 Disputed
+### Issue 6: Copilot Model Status Disputed
 
 - **Symptoms:** An examiner or internal legal team questions whether M365 Copilot meets the SR 11-7 definition of a "model," creating uncertainty about whether any MRM framework is required.
 - **Root Cause:** SR 11-7 defines models as quantitative methods applying "statistical, economic, financial, or mathematical theories, techniques, and assumptions." Copilot is an LLM — not a traditional quantitative model — and there is genuine ambiguity about how the definition applies.

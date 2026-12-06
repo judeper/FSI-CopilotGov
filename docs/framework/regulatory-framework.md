@@ -285,9 +285,9 @@ This document maps the FSI Copilot Governance Framework controls to applicable U
 
 ---
 
-### OCC Bulletin 2011-12 / Federal Reserve SR 11-7 -- Model Risk Management
+### OCC Bulletin 2026-13 / Federal Reserve SR 26-2 -- Model Risk Management
 
-**Overview:** Provides guidance on model risk management (MRM) for banks using models in decision-making. Requires model validation, ongoing monitoring, governance, and independent validation.
+**Overview:** Revised interagency guidance on model risk management (MRM) that describes sound principles for model development and use, model validation and monitoring, and governance and controls, tailored to a banking organization's model risk profile. It does not set forth enforceable standards or prescriptive requirements, and generative AI and agentic AI models are not within its scope. OCC Bulletin 2011-12 was rescinded, and Federal Reserve SR 11-7 was superseded, on 17 April 2026. Both were replaced by revised interagency model risk management guidance (OCC Bulletin 2026-13; Federal Reserve SR 26-2). That guidance states that generative AI and agentic AI models are not within its scope.
 
 **Key Requirements for M365 Copilot:**
 
@@ -442,7 +442,7 @@ The following state regulations may apply but require separate analysis beyond t
 
 | Priority | Control | Regulation | Why |
 |----------|---------|------------|-----|
-| 1 | 3.8 (Model Risk Documentation) | OCC 2011-12, SR 11-7 | MRM for high-impact Copilot use cases |
+| 1 | 3.8 (Model Risk Documentation) | OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope) | MRM for high-impact Copilot use cases |
 | 2 | 1.1 (Oversharing Assessment) | GLBA §501(b) | Customer information protection |
 | 3 | 3.1 (Copilot Audit Logging) | FFIEC | Audit and examination readiness |
 | 4 | 2.1 (DLP Policies) | GLBA §501(b) | Technical safeguards |
@@ -501,7 +501,7 @@ The following state regulations may apply but require separate analysis beyond t
 | Regulation | Baseline | Recommended | Regulated |
 |------------|----------|-------------|-----------|
 | GLBA §501(b) | Basic safeguards | Comprehensive DLP | Full security program |
-| OCC 2011-12 / SR 11-7 | N/A | Awareness docs | Formal MRM alignment |
+| OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope) | N/A | Awareness docs | Firm's own model risk management policy |
 | FFIEC IT Handbook | Basic controls | IT risk assessment | Full FFIEC alignment |
 
 ---
@@ -551,7 +551,7 @@ The following state regulations may apply but require separate analysis beyond t
 | SEC Reg BI | 3 controls | Supervisory review |
 | Sarbanes-Oxley §§302/404 | 4 controls | Internal controls, audit trail |
 | GLBA §501(b) | 6 controls | Safeguards, vendor management |
-| OCC 2011-12 / SR 11-7 | 4 controls | Model risk management |
+| OCC Bulletin 2026-13 / Federal Reserve SR 26-2 (model risk management guidance, April 2026; generative and agentic AI models are outside its scope) | 4 controls | Model risk management |
 | CFPB UDAAP | 4 controls | Consumer protection |
 | FFIEC IT Handbook | 4 controls | IT governance, vendor management |
 
